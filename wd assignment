@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Homepage</title>
+</head>
+<body>
+    <!-- ================= Header Section ================= -->
+    <header>
+        <h1> Welcome to Travel Explorer</h1>
+        <p><b>Discover</b> the BEST TRAVEL DESTINATIONS, 
+        <u>exciting packages</u>, and leave that boring routine behind!
+        <hr>
+    </header>
+
+    <!-- ================= About Section ================= -->
+    <section>
+        <h2>About Our Travel Website</h2>
+        <p>
+            Travelling opens doors to new <b>cultures</b>, <i>adventures</i>, 
+            and <u>memories</u> that last forever.  
+            At <b>Travel Explorer</b>, we bring you the <i>best packages</i> 
+            and guides to make your trips stress-free.
+        </p>
+        <br>
+    </section>
+
+    <!-- ================= Images Section ================= -->
+    <section>
+        <h2>Travel Highlights</h2>
+        <img src="https://www.outlooktravelmag.com/media/bali-1-1679062958.profileImage.2x-1536x884.webp." 
+             alt="Travel Destination - Bali" width="300">
+        <img src="https://hips.hearstapps.com/hmg-prod/images/paris-skyline-with-eiffel-tower-on-a-sunny-day-wide-royalty-free-image-1722542669.jpg?crop=0.567xw:0.849xh;0.228xw,0.0264xh&resize=1200:" 
+             alt="Travel Activity - Eiffel Tower" width="300">
+        <hr>
+    </section>
+
+    <!-- ================= Hyperlinks Section ================= -->
+    <section>
+        <h2>Important Links</h2>
+        <ul>
+            <li><a href="#contact">Go to Contact Us (Jump Link)</a></li>
+            <li><a href="https://www.spreadwings.com" target="_blank">Visit Spread Wings (External Link)</a></li>
+            <li><a href="index.html">Return to Homepage</a></li>
+        </ul>
+        <hr>
+    </section>
+
+    <!-- ================= Lists Section ================= -->
+    <section>
+        <h2>Travel Lists</h2>
+
+        <!-- Ordered List -->
+        <h3>Top 5 Travel Destinations</h3>
+        <ol>
+            <li>Dubai</li>
+            <li>Bali</li>
+            <li>Singapore</li>
+            <li>Tokyo</li>
+            <li>Paris</li>
+        </ol>
+
+        <!-- Unordered List -->
+        <h3>Travel Essentials to Pack</h3>
+        <ul>
+            <li>Passport & Tickets</li>
+            <li>Camera</li>
+            <li>Travel Insurance</li>
+            <li>Comfortable Shoes</li>
+            <li>Power Bank</li>
+        </ul>
+
+        <!-- Definition List -->
+        <h3>Travel Terms</h3>
+        <dl>
+
+            <dd>Itnerary:</dd>
+                <i> planned route or journey with details of activities.</i>
+            <dd> Visa:</dd>
+            <i> An endorsement on a passport indicating permission to enter a country.</i>
+            <dd>Backpacking:</dd>
+            <i>Traveling while carrying all essential belongings in a backpack.</i>
+        </dl>
+        <hr>
+    </section>
+
+    <!-- ================= Table Section ================= -->
+    <section>
+        <h2>Travel Packages</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Destination</th>
+                <th>Price</th>
+                <th>Duration</th>
+            </tr>
+            <tr>
+                <td>Dubai</td>
+                <td>$1200</td>
+                <td>5 Days</td>
+            </tr>
+            <tr>
+                <td>Bali</td>
+                <td>$900</td>
+                <td>7 Days</td>
+            </tr>
+            <tr>
+                <td>Singapore</td>
+                <td>$1500</td>
+                <td>6 Days</td>
+            </tr>
+            <tr>
+                <td>Tokyo</td>
+                <td>$1100</td>
+                <td>4 Days</td>
+            </tr>
+            <tr>
+                <td>Paris</td>
+                <td>$1200</td>
+                <td>5 Days</td>
+            </tr>
+        </table>
+        <hr>
+    </section>
+
+    <!-- ================= Contact Section ================= -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:info@travelexplorer.com">info@travelexplorer.com</a></p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <!-- ================= Footer Section ================= -->
+    <footer>
+        <hr>
+        <p>&copy; 2025 Travel Explorer </p>
+    </footer>
+
+</body>
+</html>
